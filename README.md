@@ -1,5 +1,7 @@
 # Hi, I'm Ilya 👋
 
+[Русский README](README.ru.md)
+
 Junior .NET / Backend Developer
 
 I’m a beginner software developer from Russia, focused on building desktop applications, backend systems, and automation bots.
